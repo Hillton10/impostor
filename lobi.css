@@ -1,0 +1,159 @@
+/* Contenedor principal del lobby */
+.lobi-container {
+  gap: 20px;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Título del lobby */
+.lobi-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #2ed573;
+  text-align: center;
+  text-shadow: 1px 1px 3px #000;
+}
+
+/* Top-bar modernizada */
+.lobi-top-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px; /* espacio entre botones y contador */
+}
+
+/* Botón agregar */
+.top-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #ff6b81, #ff4757);
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.top-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(255, 71, 87, 0.5);
+}
+
+/* Contador de impostores */
+.impostor-counter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff6b81;
+  user-select: none;
+}
+
+.imp-btn {
+  background: linear-gradient(135deg, #ff6b81, #ff4757);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.imp-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 3px 6px rgba(255, 71, 87, 0.5);
+}
+
+/* Lista de jugadores en grid 2xN */
+.player-list {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 jugadores por fila */
+  gap: 12px; /* espacio entre jugadores */
+  margin-bottom: 20px;
+}
+
+/* Cada jugador */
+.player {
+  display: flex;
+  flex-direction: column; /* imagen arriba, nombre abajo */
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: #1e1e1e;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.player.selected {
+  outline: 2px solid #ff4757;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(255, 71, 87, 0.5);
+}
+
+/* Foto del jugador */
+.player img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 8px; /* espacio entre foto y nombre */
+}
+
+/* Nombre del jugador */
+.player span {
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  word-break: break-word; /* evita que nombres largos rompan el diseño */
+}
+
+/* Botones de la parte inferior */
+.lobi-bottom-bar {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+
+.bottom-btn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #57606f, #2f3542);
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.bottom-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Botón continuar destacado */
+.continue-btn {
+  background: linear-gradient(135deg, #2ed573, #1e90ff);
+}
+
+.continue-btn:hover {
+  box-shadow: 0 4px 10px rgba(46, 213, 115, 0.5);
+}
+
+/* Responsive: 1 jugador por fila en pantallas muy pequeñas */
+@media (max-width: 360px) {
+  .player-list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,160 @@
+/* Contenedor principal */
+.votacion-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 16px;
+  width: 100%;
+}
+
+/* Título */
+.votacion-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2ed573;
+  text-align: center;
+  text-shadow: 1px 1px 4px #000;
+  margin-bottom: 20px;
+}
+
+/* Lista de jugadores para votar */
+.votes-list {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 jugadores por fila */
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Cada jugador para votar */
+.vote-player {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  background: #1e1e1e;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vote-player.selected {
+  outline: 2px solid #ff4757;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(255, 71, 87, 0.5);
+}
+
+.vote-player img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.vote-player span {
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  word-break: break-word;
+}
+
+/* Botón votar */
+.votacion-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #2ed573, #1e90ff);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.votacion-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(46, 213, 115, 0.5);
+}
+
+/* Resultado */
+.votacion-result {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* Resultado texto */
+#resultText {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#resultText.victoria {
+  color: #2ed573; /* verde */
+}
+
+#resultText.derrota {
+  color: #ff4757; /* rojo */
+}
+
+/* Lista de impostores */
+.impostor-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Botones de resultado */
+.result-buttons {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Botones generales ya definidos */
+.bottom-btn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #57606f, #2f3542);
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.bottom-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+/* Texto de resultado */
+#resultText {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+#resultText.victoria {
+  color: #2ed573; /* verde */
+}
+
+#resultText.derrota {
+  color: #ff4757; /* rojo */
+}
+
+
+/* Responsive */
+@media (max-width: 360px) {
+  .votes-list {
+    grid-template-columns: 1fr;
+  }
+}
