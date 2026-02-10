@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VETA</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Contenedor centrado */
+  body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    overflow: hidden;
+  }
+
+  /* Texto VETA estilo zombi/desangrado */
+  .veta-text {
+    font-size: 80px;
+    font-family: 'Creepster', cursive; /* estilo terror */
+    color: #39ff14; /* verde neón */
+    text-shadow:
+      0 0 5px #39ff14,
+      0 0 10px #39ff14,
+      0 0 20px #39ff14,
+      0 0 40px #0f0,
+      2px 2px 5px #ff0000,
+      -2px -2px 5px #ff0000; /* efecto sangrado */
+    animation: flicker 1.5s infinite;
+  }
+
+  @keyframes flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+    20%, 24%, 55% { opacity: 0.5; }
+  }
+
+  /* Fuente desde Google Fonts */
+  @import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+</style>
+<script>
+  // Redirigir automáticamente a menu.html después de 3 segundos
+  setTimeout(() => {
+    window.location.href = "menu.html";
+  }, 3000);
+</script>
+</head>
+<body>
+
+<div class="veta-text">VETA</div>
+
+</body>
+</html>

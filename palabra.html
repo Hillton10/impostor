@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/palabra.css">
+<script src="js/palabra.js" defer></script>
+<title>Palabra</title>
+</head>
+<body>
+
+<div class="container palabra-container">
+
+  <!-- Avatar del jugador -->
+  <div class="player-avatar">
+    <img id="avatar" src="" alt="Avatar">
+  </div>
+
+  <!-- Nombre del jugador -->
+  <h2 id="name" class="player-name"></h2>
+
+  <!-- Caja para deslizar -->
+  <div id="swipeBox" class="swipe-box">
+    Deslizar
+  </div>
+
+  <!-- Palabra o impostor -->
+  <h3 id="secret" class="secret-text"></h3>
+
+  <!-- Contador antes de votar -->
+  <div id="countdown" class="countdown" style="display:none;">30</div>
+
+  <!-- Botón principal -->
+  <button id="nextBtn" class="palabra-btn">Siguiente</button>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lobi.css"> <!-- CSS propio del lobby -->
+
+<!-- 👥 Jugadores base -->
+<script src="js/data.js" defer></script>
+
+<!-- 🔐 Palabras y pistas -->
+<script src="js/secretas.js" defer></script>
+
+<!-- 🎮 Lógica del lobby -->
+<script src="js/lobby.js" defer></script>
+
+<title>Lobby</title>
+</head>
+<body>
+
+<div class="container lobi-container">
+
+  <h1 class="lobi-title">👥 Lobby</h1>
+
+  <!-- Top-bar con botón agregar y contador de impostores -->
+  <div class="top-bar lobi-top-bar">
+    <button class="top-btn" onclick="addPlayer()">Agregar</button>
+    
+    <div class="impostor-counter">
+      Impostores:
+      <button class="imp-btn" onclick="decreaseImpostor()">-</button>
+      <span id="impCount">1</span>
+      <button class="imp-btn" onclick="addImpostor()">+</button>
+    </div>
+  </div>
+
+  <!-- Lista de jugadores -->
+  <div id="playerList" class="player-list"></div>
+
+  <!-- Botones inferiores -->
+  <div class="bottom-bar lobi-bottom-bar">
+    <button class="bottom-btn" onclick="location.href='menu.html'">Atrás</button>
+    <button class="bottom-btn continue-btn" onclick="continueGame()">Continuar</button>
+  </div>
+
+</div>
+
+</body>
+</html>

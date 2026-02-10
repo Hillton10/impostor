@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/votacion.css">
+<script src="js/secretas.js" defer></script>
+<script src="js/votacion.js" defer></script>
+
+<title>Votación</title>
+</head>
+<body>
+
+<div class="container votacion-container">
+
+  <!-- Título -->
+  <h1 class="votacion-title">🗳️ VOTACIÓN</h1>
+
+  <!-- Lista de jugadores para votar -->
+  <div id="votes" class="votes-list"></div>
+
+  <!-- Botón votar -->
+  <button id="voteBtn" class="votacion-btn">Votar</button>
+
+  <!-- Resultado -->
+  <div id="result" class="votacion-result" style="display:none">
+    <h2 id="resultText"></h2>
+
+    <h3>Impostores:</h3>
+    <div id="impostorList" class="impostor-list"></div>
+
+    <div class="result-buttons">
+      <button id="lobbyBtn" class="bottom-btn">Lobby</button>
+      <button id="restartBtn" class="bottom-btn">Reiniciar</button>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
